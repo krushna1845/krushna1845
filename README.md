@@ -44,9 +44,7 @@ I enjoy transforming ideas into real-world software by creating REST APIs, imple
 ### ☕ Backend & Java Ecosystem
 
 <img src="https://skillicons.dev/icons?i=java,spring,maven,hibernate&theme=light" />
-
 <br/><br/>
-
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
 <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
